@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fff5f5, #ffe3e3, #fffafa);
+  min-height: 100vh;
+  padding: 25px;
+  color: #2b2b2b;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.background-shape {
+  position: fixed;
+  border-radius: 50%;
+  z-index: 0;
+  opacity: 0.15;
+  filter: blur(10px);
+}
+
+.shape1 {
+  width: 280px;
+  height: 280px;
+  background: #ff4d6d;
+  top: -80px;
+  left: -80px;
+}
+
+.shape2 {
+  width: 320px;
+  height: 320px;
+  background: #ffb3c1;
+  bottom: -100px;
+  right: -100px;
+}
+
+.container {
+  width: 95%;
+  max-width: 1250px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.93);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 15px 35px rgba(180, 22, 46, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.header {
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #ffffff, #fff1f2);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  box-shadow: 0 8px 22px rgba(193, 18, 31, 0.25);
+}
+
+.title-area h1 {
+  font-size: 34px;
+  color: #b11226;
+  margin-bottom: 6px;
+}
+
+.title-area p {
+  font-size: 18px;
+  color: #0b7a42;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.title-area span {
+  display: inline-block;
+  background: #b11226;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+}
+
+.header-contact {
+  background: linear-gradient(135deg, #fff0f1, #ffe5e8);
+  padding: 18px;
+  border-radius: 18px;
+  min-width: 280px;
+  border: 1px solid #ffd4da;
+  box-shadow: 0 8px 18px rgba(180, 22, 46, 0.08);
+}
+
+.header-contact h3 {
+  color: #b11226;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.header-contact p {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #444;
+}
+
+.header-contact a {
+  color: #1565c0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.header-contact a:hover {
+  text-decoration: underline;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.form-section h2,
+.filter-section h2,
+.list-section h2 {
+  margin-bottom: 18px;
+  color: #b11226;
+  font-size: 26px;
+}
+
+.input-group {
+  margin-bottom: 17px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #f0c9cf;
+  border-radius: 14px;
+  outline: none;
+  font-size: 15px;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #d11f3a;
+  box-shadow: 0 0 0 4px rgba(209, 31, 58, 0.1);
+  transform: translateY(-1px);
+}
+
+.btn {
+  border: none;
+  padding: 13px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #d90429, #ef233c);
+  color: white;
+  box-shadow: 0 10px 18px rgba(217, 4, 41, 0.25);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 24px rgba(217, 4, 41, 0.32);
+}
+
+.side-note {
+  margin-top: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fff0f1, #ffe5e8);
+  border: 1px solid #ffd2d8;
+}
+
+.side-note h3 {
+  color: #b11226;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.side-note p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#donorCount {
+  background: linear-gradient(135deg, #ffe0e6, #ffd6dd);
+  color: #8b1022;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.donor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.donor-card {
+  background: linear-gradient(180deg, #fffefe, #fff4f5);
+  border-radius: 22px;
+  padding: 20px;
+  border: 1px solid #ffd8de;
+  box-shadow: 0 10px 25px rgba(190, 20, 45, 0.08);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.donor-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #d90429, #ef233c, #ff758f);
+}
+
+.donor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 30px rgba(190, 20, 45, 0.14);
+}
+
+.donor-card h3 {
+  color: #b11226;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.donor-card p {
+  margin-bottom: 9px;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #b11226, #e63946);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 8px 14px rgba(177, 18, 38, 0.18);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.edit-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ffbe0b, #fcbf49);
+  color: #222;
+}
+
+.edit-btn:hover {
+  transform: scale(1.03);
+}
+
+.delete-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #d90429, #ef233c);
+  color: white;
+}
+
+.delete-btn:hover {
+  transform: scale(1.03);
+}
+
+.no-data {
+  text-align: center;
+  padding: 35px;
+  color: #666;
+  font-size: 18px;
+  background: #fff7f8;
+  border-radius: 18px;
+  border: 1px dashed #f0b9c3;
+}
+
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .title-area h1 {
+    font-size: 28px;
+  }
+
+  .logo {
+    width: 95px;
+    height: 95px;
+  }
+
+  .header-contact {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .title-area h1 {
+    font-size: 24px;
+  }
+
+  .title-area p {
+    font-size: 16px;
+  }
+
+  .donor-list {
+    grid-template-columns: 1fr;
+  }
+}
